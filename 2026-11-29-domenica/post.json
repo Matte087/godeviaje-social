@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-29",
+  "theme": "domenica",
+  "themeName": "Errore da evitare",
+  "topic": "Errore da evitare",
+  "argomento": "Patente argentina: scadenza dei sei mesi",
+  "caption": "Un promemoria per chi si è trasferito in Spagna con patente argentina: non aspettare che i sei mesi siano finiti. Il termine parte dall’acquisizione della residenza normal; superato, la patente straniera non è più valida per guidare. Il Real Decreto 818/2009 consente il canje prima della scadenza. Per la patente B, la DGT indica la tasa 2.3 da 28,87 €; per la pratica argentina serve il Certificado de autenticidad y antigüedad, richiesto alla municipalidad che ha emesso la patente e apostillato. Un po’ di anticipo può evitarti di restare senza poter guidare.\n\nFonte: Sede Electrónica de la DGT — canje per Argentina ([sede.dgt.gob.es](https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G3-SL-CP/?pais=ar&utm_source=openai)) (sede.dgt.gob.es)\n\nTutte le guide: link in bio\n\n#VivereInSpagna #PatenteArgentina #TrasferirsiInSpagna #PraticheInSpagna",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "content": {
+    "label": "ERRORE DA EVITARE",
+    "topic": "Errore da evitare",
+    "bgWord": "6M",
+    "cover": {
+      "title": "Rimandi il canje: poi non guidi",
+      "subtitle": "In tutta la Spagna, con patente argentina: vale al massimo 6 mesi dalla residenza."
+    },
+    "s2": {
+      "title": "Scadono *sei mesi*",
+      "body": "In tutta la Spagna, i 6 mesi decorrono da quando acquisisci la residenza normal. Dopo, la patente argentina non è più valida per guidare. Il Real Decreto 818/2009 permette di chiedere il canje senza aspettare la fine dei sei mesi.",
+      "tear": {
+        "type": "documento",
+        "title": "Tieni pronti questi documenti",
+        "lines": [
+          "Pasaporte o TIE in corso di validità",
+          "Informe de aptitud psicofísica, grupo I",
+          "Originale da consegnare in Jefatura"
+        ],
+        "hi": 1
+      }
+    },
+    "s3": {
+      "title": "Prepara il *canje*",
+      "items": [
+        "Chiedi il Certificado de autenticidad y antigüedad alla municipalidad argentina che ti ha rilasciato la patente; apostillalo con Apostilla de La Haya.",
+        "Per patente B, il canje non richiede prove aggiuntive: tasa 2.3, 28,87 €.",
+        "Avvia la pratica nella Sede Electrónica de la DGT e finalizzala consegnando la patente originale alla Jefatura Provincial de Tráfico."
+      ],
+      "save": "Salva il post: ti servirà quando prepari il canje."
+    }
+  }
+}
