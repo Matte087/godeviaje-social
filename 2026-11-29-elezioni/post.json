@@ -1,0 +1,47 @@
+{
+  "content": {
+    "label": "ELEZIONI 29N",
+    "topic": "Elezioni in Spagna · dati provvisori",
+    "bgWord": "184",
+    "cover": {
+      "title": "Spagna, svolta: vince il *PP*",
+      "subtitle": "PP e Vox insieme superano i 176 seggi. Sánchez non ha più i numeri per governare."
+    },
+    "s2": {
+      "title": "Il *punteggio*",
+      "body": "*PP* 133 seggi: primo partito\n*PSOE* 117 seggi\n*Vox* 51 seggi\nPer governare servono *176 seggi*. PP + Vox fanno *184*. Tutti gli altri insieme non ci arrivano.",
+      "tear": {
+        "type": "documento",
+        "title": "Partita quasi chiusa",
+        "lines": [
+          "Contato l'84% dei voti (ore 22:33)",
+          "Risultato finale nella notte",
+          "Voti dall'estero: tra qualche giorno"
+        ],
+        "hi": 0
+      }
+    },
+    "s3": {
+      "title": "Cosa cambia *per te*",
+      "items": [
+        "Per ora *non cambia niente*: NIE, residenza, sanità e lavoro restano come prima.",
+        "Il nuovo governo nasce *nelle prossime settimane*, quando il Congreso vota il presidente.",
+        "Fino ad allora resta il governo di Sánchez, *en funciones*.",
+        "Da italiano non votavi: alle generali votano solo gli spagnoli. Tu voti alle *comunali* e alle *europee*."
+      ],
+      "save": "Seguici: ti diciamo noi cosa cambia davvero."
+    }
+  },
+  "date": "2026-11-29",
+  "theme": "elezioni",
+  "themeName": "Elezioni 29N",
+  "topic": "Elezioni generali in Spagna",
+  "argomento": "Risultati provvisori elezioni generali 29N",
+  "caption": "Elezioni generali in Spagna, dati provvisori del Ministerio del Interior (84% dei voti contati, ore 22:33): il PP è il primo partito con 133 seggi, il PSOE ne ha 117, Vox 51.\n\nPer governare servono 176 seggi: PP e Vox insieme arrivano a 184. Il conteggio finale arriva nella notte, i voti degli spagnoli all'estero nei prossimi giorni.\n\nE per chi vive qui? Per ora non cambia niente: NIE, residenza, sanità e lavoro restano come prima. Il nuovo governo nascerà nelle prossime settimane, con il voto del Congreso. Fino ad allora resta il governo attuale, en funciones.\n\nFonte: Ministerio del Interior, risultati provvisori delle elezioni generali del 29 novembre 2026\n\nTutte le guide: link in bio\n\n#VivereInSpagna #Elezioni29N #ItalianiInSpagna #Spagna",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ]
+}
