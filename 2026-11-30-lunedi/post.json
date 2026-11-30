@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-30",
+  "theme": "lunedi",
+  "themeName": "Evento della settimana",
+  "topic": "Fira di Santa Llúcia",
+  "argomento": "Mercatino di Natale a Barcellona",
+  "caption": "Barcellona ha già acceso l’atmosfera natalizia: la Fira di Santa Llúcia è all’Avinguda de la Catedral dal 27 novembre al 23 dicembre 2026. Tra 211 bancarelle trovi decorazioni e articoli per le feste, ma anche artigianato e idee regalo. La fiera celebra il 240° anniversario dalle prime date documentate. È aperta ogni giorno dalle 10:00 alle 21:00 e l’ingresso è gratuito. Per arrivare, puoi usare la metro Catalunya, Urquinaona, Liceu o Jaume I, oppure i bus 17, 19, 40, 45 e 120. Una tradizione tutta da passeggiare, nel cuore della città.\n\nFonte: Agenda Cultural de la Generalitat de Catalunya – Fira de Santa Llúcia (agenda.cultura.gencat.cat)\n\nTutte le guide: link in bio\n\n#Barcellona #VivereInSpagna #NataleABarcellona #FiraDeSantaLlúcia",
+  "imageKind": "ai",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "content": {
+    "label": "EVENTO DELLA SETTIMANA",
+    "topic": "Fira di Santa Llúcia",
+    "bgWord": "BCN",
+    "cover": {
+      "title": "Il Natale arriva in cattedrale",
+      "subtitle": "A Barcellona, la Fira di Santa Llúcia è già aperta."
+    },
+    "s2": {
+      "title": "La fiera *è qui*",
+      "body": "Dal 27 novembre al 23 dicembre 2026, la Fira anima l’Avinguda de la Catedral. Ci sono 211 bancarelle: 181 dedicate al Natale e 30 ad artigianato e regali. Nel 2026 celebra il 240° anniversario dalle prime date documentate.",
+      "tear": {
+        "type": "calendario",
+        "title": "Tre tappe speciali",
+        "lines": [
+          "Tió gigante al Pla de la Catedral",
+          "Diada natalizia: 12 dicembre",
+          "Presepe monumentale a plaça Sant Jaume"
+        ],
+        "hi": 1
+      }
+    },
+    "s3": {
+      "title": "Arriva *in metro*",
+      "items": [
+        "Metro: Catalunya, Urquinaona, Liceu o Jaume I.",
+        "Bus: 17, 19, 40, 45 e 120.",
+        "Ogni giorno 10:00–21:00; ingresso gratuito."
+      ],
+      "save": "Salva orari e fermate per la tua visita."
+    }
+  }
+}
