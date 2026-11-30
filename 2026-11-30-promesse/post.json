@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-30",
+  "theme": "promesse",
+  "themeName": "Elezioni 29N",
+  "topic": "Le 5 promesse di Feijóo",
+  "argomento": "Le 5 promesse elettorali del PP che riguardano chi vive in Spagna",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg",
+    "slide-4.jpg",
+    "slide-5.jpg",
+    "slide-6.jpg"
+  ],
+  "content": {
+    "label": "ELEZIONI 29N",
+    "topic": "Le 5 promesse di Feijóo",
+    "bgWord": "5",
+    "cover": {
+      "title": "Le 5 promesse di *Feijóo*",
+      "subtitle": "Il PP ha vinto le elezioni. Ecco cosa ha promesso e cosa può cambiare per chi vive in Spagna."
+    },
+    "pages": [
+      {
+        "topline": "Promessa 1 di 5 · Casa",
+        "title": "Un milione di *case*",
+        "body": "Il PP promette di costruire *1 milione di case* e di dare i permessi per costruire in 3 mesi.\nVuole abolire la Ley de Vivienda: stop ai limiti sugli affitti nelle zone più care.",
+        "tear": {
+          "type": "documento",
+          "title": "Per te che cerchi casa",
+          "lines": [
+            "Prima casa sotto i 40 anni: IVA al 4%",
+            "Detrazioni per chi è in affitto",
+            "Okupas fuori in 48 ore, con ordine del giudice"
+          ],
+          "hi": 0
+        }
+      },
+      {
+        "topline": "Promessa 2 di 5 · Giovani",
+        "title": "Meno tasse ai *giovani*",
+        "body": "Chi lavora e ha *tra 18 e 35 anni* paga meno IRPF per 4 anni: sconto del 100% il primo anno, poi 75%, 50% e 25%.\nIRPF zero anche per chi guadagna il salario minimo.",
+        "tear": {
+          "type": "documento",
+          "title": "Chi ne beneficia",
+          "lines": [
+            "Dipendenti e autónomos dai 18 ai 35 anni",
+            "Chi guadagna il salario minimo (SMI)",
+            "Sotto i 40: risparmio casa fino a 2.000 € l'anno"
+          ],
+          "hi": 0
+        }
+      },
+      {
+        "topline": "Promessa 3 di 5 · Spesa",
+        "title": "IVA zero sul *cibo*",
+        "body": "IVA allo *0%* sugli alimenti di base, come carne, pesce e conserve.\nVale finché dura l'inflazione.",
+        "tear": {
+          "type": "biglietto",
+          "title": "Al supermercato",
+          "lines": [
+            "Carne e pesce: IVA 0%",
+            "Conserve: IVA 0%",
+            "Solo finché c'è inflazione"
+          ],
+          "hi": 0
+        }
+      },
+      {
+        "topline": "Promessa 4 di 5 · Lavoro",
+        "title": "Vita più facile agli *autónomos*",
+        "body": "Gli autónomos sotto gli *85.000 €* non dovranno più incassare né dichiarare l'IVA.\nMeno moduli da presentare ogni trimestre.",
+        "tear": {
+          "type": "calendario",
+          "title": "Se apri partita IVA",
+          "lines": [
+            "Quota zero il primo anno",
+            "Meno dichiarazioni trimestrali",
+            "Per ogni norma nuova, tre eliminate"
+          ],
+          "hi": 0
+        }
+      },
+      {
+        "topline": "Promessa 5 di 5 · Stranieri",
+        "title": "Regole nuove per gli *stranieri*",
+        "body": "Visti a punti (studi, lavoro, lingua) e *quote annuali* di lavoratori stranieri.\nPer rinnovare alcuni permessi servirà sapere lo spagnolo e conoscere la Costituzione.",
+        "tear": {
+          "type": "mappa",
+          "title": "E per gli italiani?",
+          "lines": [
+            "Da cittadino UE non hai permessi da rinnovare",
+            "Queste regole riguardano gli extra-UE",
+            "Cittadinanza: nuova legge con più requisiti"
+          ],
+          "hi": 0
+        }
+      }
+    ]
+  },
+  "caption": "Il PP ha vinto le elezioni generali del 29 novembre: 132 seggi su 350 (32,5% dei voti). Il PSOE ne ha 116, Vox 52. Insieme PP e Vox arrivano a 184, sopra i 176 che servono per governare (dati del Ministerio del Interior; mancano solo i voti degli spagnoli all'estero).\n\nEcco le 5 promesse del programma del PP che toccano di più chi vive in Spagna: casa, tasse per i giovani, IVA sul cibo, autónomos e regole per gli stranieri.\n\nAttenzione: sono promesse elettorali, non leggi. Per diventare realtà servono i voti del Congreso, e quindi anche l'accordo con Vox. Noi ti aggiorniamo quando qualcosa cambia davvero.\n\nFonte: programma elettorale del PP \"La Reconstrucción Nacional\" (elezioni generali 2026) e Ministerio del Interior\n\nSalva il post e seguici per sapere cosa cambia per te.\n\n#VivereInSpagna #Elezioni29N #ItalianiInSpagna #Spagna"
+}
