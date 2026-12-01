@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "theme": "martedi",
+  "themeName": "Burocrazia facile",
+  "topic": "Burocrazia facile",
+  "argomento": "Verificare chi affitta la casa",
+  "caption": "Hai trovato una casa che ti piace? Prima di versare denaro, la Nota Simple Informativa ti aiuta a confrontare chi risulta titolare dell’immobile con chi firma il contratto. In tutta la Spagna, il Registro de la Propiedad riporta nella nota l’identità dei titolari iscritti e i dati della finca. Ricorda: è informativa e non fa fede come una certificación registral. Nella richiesta, identifica l’immobile e spiega brevemente il tuo interés legítimo, come prevede l’artículo 222 bis de la Ley Hipotecaria. Un controllo concreto, senza panico, per cercare casa con più serenità.\n\nFonte: BOE — Ley Hipotecaria, articoli 222 e 222 bis ([boe.es](https://boe.es/buscar/act.php?id=BOE-A-1946-2453&lang=es&p=20230509&tn=1)) (boe.es)\n\nTutte le guide: link in bio\n\n#VivereInSpagna #AffittoSpagna #CasaInSpagna #BurocraziaFacile",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "content": {
+    "label": "BUROCRAZIA FACILE",
+    "topic": "Burocrazia facile",
+    "bgWord": "CASA",
+    "cover": {
+      "title": "Prima verifica chi affitta",
+      "subtitle": "Un passaggio semplice prima di versare denaro per una casa in Spagna."
+    },
+    "s2": {
+      "title": "Cosa dice *il Registro*",
+      "body": "In tutta la Spagna, la *Nota Simple Informativa* riporta l’identità dei titolari iscritti e i dati della finca. È solo informativa: non fa fede come una certificación registral. Confronta il nome iscritto con chi firma il contratto prima di pagare.",
+      "tear": {
+        "type": "documento",
+        "title": "Mini-promemoria",
+        "lines": [
+          "Finca: identificazione senza dubbi",
+          "Nome e cognome come iscritti",
+          "Richiesta motivata in poche parole"
+        ],
+        "hi": 1
+      }
+    },
+    "s3": {
+      "title": "Fai questi *3 passaggi*",
+      "items": [
+        "Presenta la richiesta al *Registro de la Propiedad*: indica l’indirizzo completo e, se disponibile, la referencia catastral.",
+        "L’*artículo 222 bis de la Ley Hipotecaria* prevede di identificare la finca e indicare l’interés legítimo.",
+        "Ricevuta la nota, confronta il *titular registral* con chi firma il contrato; chiarisci eventuali differenze prima di pagare."
+      ],
+      "save": "Salva il post prima di cercare casa."
+    }
+  }
+}
