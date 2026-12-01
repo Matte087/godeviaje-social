@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-01",
+  "kind": "quiz",
+  "theme": "quiz-martedi",
+  "themeName": "Quiz: cosa vuol dire?",
+  "topic": "Indovina l’espressione spagnola",
+  "argomento": "Espressione idiomatica con il pane",
+  "caption": "Sfida lampo per chi sta imparando lo spagnolo: questa espressione sembra parlare proprio di pane… ma sarà davvero una questione di merenda? 😄 Scegli la risposta che ti convince di più e tienila a mente prima di scorrere: vediamo chi nel gruppo ha l’intuito da madrelingua!\n\nA, B o C? Scrivilo nei commenti, poi scorri per la risposta.\n\nFonte: Real Academia Española — Diccionario del estudiante (temporalweb.asale.org)\n\nTutte le guide: link in bio\n\n#spagnolo #vivereinSpagna #impararespagnolo #quizlinguistico",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "stories": [
+    "story-new.jpg",
+    "story-answer.jpg"
+  ],
+  "content": {
+    "kind": "quiz",
+    "lang": "it",
+    "label": "QUIZ · COSA VUOL DIRE?",
+    "topic": "Indovina l’espressione spagnola",
+    "question": "Cosa vuol dire *ser pan comido*?",
+    "options": [
+      "Essere appena sfornato",
+      "Essere offerto al bar",
+      "Essere facilissimo"
+    ],
+    "correct": 2,
+    "hint": "Pensa a un compito così semplice che lo finisci prima ancora di apparecchiare!",
+    "answer": {
+      "title": "È proprio *facilissimo*!",
+      "body": "Il Diccionario del estudiante della RAE spiega che si dice di una cosa molto facile da fare o da ottenere; di solito si usa con ser. «El examen fue pan comido» significa «L’esame è stato facilissimo».",
+      "extra": "La RAE fa anche questo esempio: «Arreglo la avería en dos minutos; es pan comido»."
+    }
+  }
+}

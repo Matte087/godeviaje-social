@@ -76,5 +76,11 @@
     "tema": "martedi",
     "argomento": "Verificare chi affitta la casa",
     "fonteId": "vivienda.md"
+  },
+  {
+    "data": "2026-12-01",
+    "tema": "quiz-martedi",
+    "argomento": "Espressione idiomatica con il pane",
+    "fonteId": null
   }
 ]
