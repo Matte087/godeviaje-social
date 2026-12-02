@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "kind": "post",
+  "theme": "mercoledi",
+  "themeName": "Parola spagnola del giorno",
+  "topic": "Parola spagnola del giorno",
+  "argomento": "Referencia catastral per la casa",
+  "caption": "Quando cerchi casa o prepari una pratica, potresti incontrare la referencia catastral: è l’identificatore ufficiale dell’immobile. In Comunitat Valenciana, come nel resto del territorio catastale spagnolo, è composta da 20 caratteri alfanumerici. La trovi nei dati del Catastro e può comparire anche nel recibo del IBI. Nelle frasi del carosello vedi come nominarla in spagnolo: così, se ti chiedono questo dato, riconosci subito di cosa stanno parlando. Una parola concreta da tenere a mente per le pratiche legate alla casa.\n\nFonte: Dirección General del Catastro — Referencia catastral (catastro.hacienda.gob.es)\n\nTutte le guide: link in bio\n\n#vivereinSpagna #spagnoloperitaliani #casainSpagna",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "stories": [
+    "story-new.jpg"
+  ],
+  "content": {
+    "label": "PAROLA DEL GIORNO",
+    "topic": "Parola spagnola del giorno",
+    "bgWord": "IBI",
+    "cover": {
+      "title": "*Referencia catastral*",
+      "subtitle": "Il codice che identifica un immobile: lo incontri tra Catastro e pratiche di casa."
+    },
+    "s2": {
+      "title": "A cosa *serve*?",
+      "body": "In Comunitat Valenciana, la referencia catastral identifica ufficialmente un immobile. È composta da *20 caratteri alfanumerici* e serve a riconoscere il bene nelle pratiche e nei dati del Catastro.",
+      "tear": {
+        "type": "documento",
+        "title": "Un codice per la casa",
+        "lines": [
+          "Utile nelle pratiche immobiliari",
+          "Associata a un immobile",
+          "Compare nei documenti catastali"
+        ],
+        "hi": 0
+      }
+    },
+    "s3": {
+      "title": "Esempi *in pratica*",
+      "items": [
+        "¿Cuál es la referencia catastral de esta vivienda? — Qual è la referencia catastral di questa casa?",
+        "El recibo del IBI muestra la referencia catastral. — La ricevuta dell’IBI riporta la referencia catastral.",
+        "Localiza la vivienda en el Catastro con la referencia catastral. — Trova la casa nel Catastro con la referencia catastral."
+      ],
+      "save": "Salva il post per la prossima pratica di casa."
+    }
+  }
+}
