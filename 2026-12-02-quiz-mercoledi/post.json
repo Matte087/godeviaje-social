@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "kind": "quiz",
+  "theme": "quiz-mercoledi",
+  "themeName": "Quiz: vero o falso?",
+  "topic": "Una sfida tra fiumi",
+  "argomento": "Lunghezza dei fiumi iberici",
+  "caption": "Piccolo duello geografico: Tago contro Ebro! Prima di scorrere, scegliete chi vince e scrivete la vostra risposta nei commenti. Niente mappe aperte, solo intuito e spirito di squadra: vediamo chi ha il radar fluviale più allenato. Attenzione, il confine può cambiare le carte in tavola!\n\nVero o falso? Scrivilo nei commenti, poi scorri per la risposta.\n\nFonte: Instituto Geográfico Nacional (IGN) – Centro Nacional de Información Geográfica (ign.es)\n\nTutte le guide: link in bio\n\n#VivereInSpagna #CuriositàSpagnole #QuizGeografico",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "stories": [
+    "story-new.jpg",
+    "story-answer.jpg"
+  ],
+  "content": {
+    "kind": "quiz",
+    "lang": "it",
+    "label": "QUIZ · VERO O FALSO?",
+    "topic": "Una sfida tra fiumi",
+    "question": "Il *Tago* è più lungo dell’*Ebro*, anche se il suo corso passa anche dal Portogallo.",
+    "options": [
+      "Vero",
+      "Falso"
+    ],
+    "correct": 0,
+    "hint": "Uno dei due fiumi attraversa un confine nazionale durante il suo viaggio.",
+    "answer": {
+      "title": "Vince il *Tago*!",
+      "body": "Vero! Il Tago misura 1.007 km ed è il più lungo della penisola iberica. L’Ebro misura 956 km: è il più lungo che scorre interamente in Spagna, ma il Tago supera il confine e continua in Portogallo.",
+      "extra": "L’Ebro attraversa sette comunità autonome, da Cantabria a Catalogna."
+    }
+  }
+}
