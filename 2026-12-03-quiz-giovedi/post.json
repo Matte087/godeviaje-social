@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "kind": "quiz",
+  "theme": "quiz-giovedi",
+  "themeName": "Quiz: di che regione è?",
+  "topic": "Indovina il riso di mare",
+  "argomento": "piatto di riso marinaro",
+  "caption": "Scrivi la tua scelta nei commenti prima di scorrere: niente sbirciate! Qui si parla di riso, profumo di mare e di un modo curioso di servire il pesce. Tre regioni, una sola risposta giusta: fate la vostra gara in famiglia o con gli amici e vediamo chi ha il radar gastronomico più fino. Pronti a giocare?\n\nA, B o C? Scrivilo nei commenti, poi scorri per la risposta.\n\nFonte: Turismo Alicante — Arroz a banda: qué es, historia y cómo se come (turismoalicante.es)\n\nTutte le guide: link in bio\n\n#GodeViaje #VivereInSpagna #CucinaSpagnola #QuizSpagna",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "stories": [
+    "story-new.jpg",
+    "story-answer.jpg"
+  ],
+  "content": {
+    "kind": "quiz",
+    "lang": "it",
+    "label": "QUIZ · DI CHE REGIONE È?",
+    "topic": "Indovina il riso di mare",
+    "question": "Riso nel brodo di *pesce di scoglio*, spesso con il pesce servito a parte: di quale comunità autonoma è tipico?",
+    "options": [
+      "Comunità Valenciana",
+      "Regione di Murcia",
+      "Catalogna"
+    ],
+    "correct": 0,
+    "hint": "Pensa a una regione mediterranea con una costa famosa per i suoi paesaggi bianchi e azzurri.",
+    "answer": {
+      "title": "È della *Comunità Valenciana*!",
+      "body": "È tipico della Comunità Valenciana, soprattutto della Marina Alta, in provincia di Alicante. Il riso cuoce nel brodo di pesce di scoglio, fatto con morralla, ñoras, aglio e pomodoro; il pesce si serve tradizionalmente a parte. Provalo nei ristoranti del litorale!",
+      "extra": "“A banda” significa “a parte”: tradizionalmente il pesce si serviva separato dal riso."
+    }
+  }
+}
