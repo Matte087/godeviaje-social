@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03",
+  "kind": "post",
+  "theme": "sabato",
+  "themeName": "Lo sapevi?",
+  "topic": "Lo sapevi?",
+  "argomento": "I codici postali raccontano la provincia",
+  "caption": "Ti eri accorto che il CAP racconta già da dove parte?\nIn Spagna il Código Postal ha cinque cifre: le prime due identificano la provincia. Per orientarti, i prefissi sono 28 per Madrid, 08 per Barcelona e 46 per Valencia. Nelle lettere, il codice va subito a sinistra del nome della località. E c’è un dettaglio curioso: la terza cifra identifica città importanti o itinerari di base, mentre le ultime due indicano aree di distribuzione o itinerari postali. Una piccola mappa nascosta in un numero che usi per pacchi e corrispondenza.\n\nFonte: BOE, Orden de 23 de enero de 1984 sul Código Postal (boe.es)\n\nTutte le guide: link in bio\n\n#VivereInSpagna #TrasferirsiInSpagna #CuriositàSpagna #PostaInSpagna",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "stories": [
+    "story-new.jpg"
+  ],
+  "content": {
+    "label": "LO SAPEVI?",
+    "topic": "Lo sapevi?",
+    "bgWord": "CAP",
+    "cover": {
+      "title": "Le prime *due cifre* svelano la provincia",
+      "subtitle": "Scopri cosa racconta il Código Postal e come si legge."
+    },
+    "s2": {
+      "title": "Cosa svela *il Código Postal*",
+      "body": "In Spagna il Código Postal ha cinque cifre. Le prime due identificano la provincia. Le ultime due indicano aree di distribuzione o itinerari postali.",
+      "tear": {
+        "type": "documento",
+        "title": "Esempi di prefisso",
+        "lines": [
+          "Madrid: 28___",
+          "Barcelona: 08___",
+          "Valencia: 46___"
+        ],
+        "hi": 0
+      }
+    },
+    "s3": {
+      "title": "Utile *quando spedisci*",
+      "items": [
+        "Sulle lettere, scrivi il Código Postal subito a sinistra del nome della località.",
+        "La terza cifra identifica città importanti o itinerari di base: un dettaglio curioso del sistema."
+      ],
+      "save": "Salva questo trucco per il prossimo invio."
+    }
+  }
+}
