@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "kind": "post",
+  "theme": "venerdi",
+  "themeName": "3 cose da fare nel weekend",
+  "topic": "Tre idee per il weekend in Spagna",
+  "argomento": "Eventi del weekend in tre città",
+  "caption": "Hai già deciso dove fare un salto?\nIl weekend del 5 e 6 dicembre porta tre idee in città diverse. A València, la mostra “Concha Piquer. Arte y Modernidad. 120 años de su nacimiento” chiude domenica 6 dicembre: la domenica la Galería del Tossal apre dalle 10:00 alle 14:00. A Barcellona, il ciclo Reteena alla Filmoteca de Catalunya è in programma dal 4 al 12 dicembre: il biglietto generale costa €4, quello ridotto €3. A Segovia, il Mercado de la Navidad in Plaza Mayor apre sabato e domenica dalle 11:00 alle 15:00 e dalle 17:00 alle 22:00. Scegli il tuo piano e salva il carosello per organizzarti!\n\nFonte: Ayuntamiento de València — mostra Concha Piquer (valencia.es)\n\nTutte le guide: link in bio\n\n#vivereinSpagna #weekendSpagna #Valencia #Barcellona #Segovia",
+  "imageKind": "ai",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "stories": [
+    "story-new.jpg"
+  ],
+  "content": {
+    "label": "WEEKEND IN SPAGNA",
+    "topic": "Tre idee per il weekend in Spagna",
+    "bgWord": "3x",
+    "cover": {
+      "title": "Questo weekend: *3 idee* in Spagna",
+      "subtitle": "Mostra a València, Reteena a Barcellona e mercato a Segovia."
+    },
+    "s2": {
+      "title": "Tre piani, *tre città*",
+      "body": "València — mostra su Concha Piquer, domenica 6 dicembre.\nBarcellona — ciclo Reteena, sabato 5 e domenica 6 dicembre.\nSegovia — Mercado de la Navidad, sabato 5 e domenica 6 dicembre.",
+      "tear": {
+        "type": "biglietto",
+        "title": "Scegli il tuo piano",
+        "lines": [
+          "Copla rivisitata in chiave artistica",
+          "Cinema fatto da giovani per giovani",
+          "Un mercato nel cuore della città"
+        ],
+        "hi": 0
+      }
+    },
+    "s3": {
+      "title": "Tre dritte *pratiche*",
+      "items": [
+        "Alla Galería del Tossal, domenica: 10:00–14:00.",
+        "Alla Filmoteca de Catalunya: biglietto generale €4, ridotto €3.",
+        "In Plaza Mayor, il mercado apre 11:00–15:00 e 17:00–22:00."
+      ],
+      "save": "Salva il carosello e scegli il tuo piano!"
+    }
+  }
+}
