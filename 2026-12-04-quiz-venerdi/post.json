@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "kind": "quiz",
+  "theme": "quiz-venerdi",
+  "themeName": "Quiz: Spagna pop",
+  "topic": "Misteri in un quadro spagnolo",
+  "argomento": "Pittura spagnola e scena di corte",
+  "caption": "Pronto a mettere alla prova l’occhio da detective? Guarda bene le tre opzioni e scegli il nome che ti sembra giusto. Non scorrere ancora: prima fai il tuo pronostico, poi passa alla terza slide per la soluzione. Vediamo chi nel gruppo riconosce questo capolavoro senza farsi distrarre da tutti quei personaggi!\n\nA, B o C? Scrivilo nei commenti, poi guarda la risposta alla fine del video.\n\nFonte: Museo Nacional del Prado (museodelprado.es)\n\nTutte le guide: link in bio\n\n#SpagnaPop #ArteSpagnola #QuizInstagram #VitaInSpagna",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "video": "reel.mp4",
+  "videoCover": "reel-cover.jpg",
+  "stories": [
+    "story-new.jpg",
+    "story-answer.jpg"
+  ],
+  "content": {
+    "format": "reel",
+    "kind": "quiz",
+    "lang": "it",
+    "label": "QUIZ · SPAGNA POP",
+    "topic": "Misteri in un quadro spagnolo",
+    "question": "Chi dipinse *Las Meninas*, il celebre quadro spagnolo pieno di personaggi?",
+    "options": [
+      "Francisco Goya",
+      "El Greco",
+      "Diego Velázquez"
+    ],
+    "correct": 2,
+    "hint": "Il pittore non resta dietro le quinte: si è infilato nella scena con pennello e cavalletto.",
+    "answer": {
+      "title": "L’ha dipinto *Velázquez*!",
+      "body": "La risposta è Diego Velázquez: dipinse *Las Meninas* nel 1656. Si inserì nella scena ritraendosi davanti al cavalletto; sullo sfondo, uno specchio riflette i volti di Felipe IV e della regina Mariana.",
+      "extra": "In primo piano c’è pure un mastino: il quadro è praticamente una foto di gruppo reale, con ospite peloso!"
+    }
+  }
+}
