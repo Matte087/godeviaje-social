@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-05",
+  "kind": "post",
+  "theme": "sabato",
+  "themeName": "Lo sapevi?",
+  "topic": "Curiosità sulla bolletta spagnola",
+  "argomento": "Due potenze nella bolletta elettrica",
+  "caption": "Hai mai guardato i picchi di potenza della tua casa?\nNel peaje 2.0 TD, per forniture in bassa tensione fino a 15 kW, la potenza si divide tra punta e valle: puoi perfino contrattare più kW in valle. La fascia valle della potenza va dalle 00:00 alle 08:00 nei feriali e copre tutto il sabato, la domenica e i festivi nazionali. Un dettaglio utile: la bolletta riporta le potenze massime richieste in ciascun periodo durante l’ultimo anno. Confrontarle con i tuoi picchi può aiutarti a capire se la potenza scelta è adatta alle tue abitudini.\n\nFonte: CNMC — La nueva factura de la luz e La potencia contratada (cnmc.es)\n\nTutte le guide: link in bio\n\n#VivereInSpagna #Bollette #TrasferirsiInSpagna #CasaInSpagna",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "video": "reel.mp4",
+  "videoCover": "reel-cover.jpg",
+  "stories": [
+    "story-new.jpg"
+  ],
+  "content": {
+    "format": "reel",
+    "label": "LO SAPEVI?",
+    "topic": "Curiosità sulla bolletta spagnola",
+    "bgWord": "kW",
+    "cover": {
+      "title": "La luce spagnola ha *due potenze*",
+      "subtitle": "Come funzionano e quale dettaglio leggere in bolletta."
+    },
+    "s2": {
+      "title": "Due potenze, *due orari*",
+      "body": "Per le utenze in bassa tensione fino a 15 kW (peaje 2.0 TD), puoi scegliere due potenze: una per punta e una per valle. Per la potenza, valle significa 00:00–08:00 nei feriali e tutte le ore di sabato, domenica e festivi nazionali.",
+      "tear": {
+        "type": "documento",
+        "title": "Pensa ai picchi",
+        "lines": [
+          "Forno mentre cucini",
+          "Lavatrice + lavastoviglie",
+          "Ricarica elettrica notturna"
+        ],
+        "hi": 2
+      }
+    },
+    "s3": {
+      "title": "Il dato *in bolletta*",
+      "items": [
+        "Puoi contrattare *più kW in valle* che in punta: utile se concentri lì i consumi potenti.",
+        "Dettaglio poco noto: la bolletta riporta le *potenze massime richieste* nei due periodi durante l’ultimo anno; confrontale prima di un cambio."
+      ],
+      "save": "Salvalo per la prossima bolletta."
+    }
+  }
+}
