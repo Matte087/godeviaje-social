@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-05",
+  "kind": "quiz",
+  "theme": "quiz-sabato",
+  "themeName": "Quiz: Spagna o Italia?",
+  "topic": "Il conto alla rovescia a tavola",
+  "argomento": "Uva di Capodanno e lenticchie",
+  "caption": "Sfida da fare con gli amici: secondo te questa usanza di Capodanno appartiene alla Spagna, all’Italia o a entrambe? Fai la tua scelta adesso, prima di scorrere alla slide della soluzione: niente sbirciatine! E tu, al brindisi di mezzanotte, preferisci qualcosa da mangiare o tieni le mani libere per il calice?\n\nA, B o C? Scrivilo nei commenti, poi guarda la risposta alla fine del video.\n\nFonte: Spain.info – Nochevieja en España (spain.info)\n\nTutte le guide: link in bio\n\n#QuizSpagnaItalia #CuriositàDiCapodanno #VivereInSpagna #GodeViaje",
+  "imageKind": "nessuna",
+  "slides": [
+    "slide-1.jpg",
+    "slide-2.jpg",
+    "slide-3.jpg"
+  ],
+  "video": "reel.mp4",
+  "videoCover": "reel-cover.jpg",
+  "stories": [
+    "story-new.jpg",
+    "story-answer.jpg"
+  ],
+  "content": {
+    "format": "reel",
+    "kind": "quiz",
+    "lang": "it",
+    "label": "QUIZ · SPAGNA O ITALIA?",
+    "topic": "Il conto alla rovescia a tavola",
+    "question": "A Capodanno, dove si mangiano *12 acini d’uva* al ritmo dei rintocchi?",
+    "options": [
+      "Spagna",
+      "Italia",
+      "Tutte e due"
+    ],
+    "correct": 0,
+    "hint": "Pensa a un conto alla rovescia molto… masticabile.",
+    "answer": {
+      "title": "È una tradizione *spagnola*!",
+      "body": "In Spagna, la notte del 31 dicembre si mangiano 12 acini, uno per ogni rintocco di mezzanotte, per augurarsi fortuna. In Italia, invece, a tavola il portafortuna classico è l’accoppiata lenticchie e cotechino: qui si mastica, là si corre dietro all’orologio!",
+      "extra": "A Madrid, la Puerta del Sol è il luogo più famoso per seguire i rintocchi: meglio allenare la mascella!"
+    }
+  }
+}
